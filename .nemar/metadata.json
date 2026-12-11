@@ -1,34 +1,131 @@
 {
   "version": "2.0",
-  "dataset_id": "on008192",
-  "source": "openneuro",
-  "source_id": "ds008192",
+  "pipeline_stage": "validated",
   "title": "InterGenSynchrony Dataset",
-  "authors": {
-    "Ryssa Moffat": {},
-    "Emily S. Cross": {}
-  },
   "license": "CC0",
   "dataset_type": "raw",
+  "authors": {
+    "Ryssa Moffat": {
+      "orcid": "0000-0002-0981-3353",
+      "affiliations": [
+        {
+          "name": "Social Brain Sciences Lab, ETH Zurich, Switzerland"
+        }
+      ]
+    },
+    "Emily S. Cross": {
+      "orcid": "0000-0002-1671-5698",
+      "affiliations": [
+        {
+          "name": "Social Brain Sciences Lab, ETH Zurich, Switzerland"
+        }
+      ]
+    }
+  },
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008192.v1.0.5",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds008192.v1.0.2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.64898/2026.06.26.734715",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2025.10.14.682029",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1016/j.actpsy.2026.107252",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1111/nyas.70272",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.3389/fnrgo.2023.1260738",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008192",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008192",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.7.0",
-  "recording_modality": [
-    "nirs"
-  ],
-  "datatypes": [
-    "nirs"
   ],
   "funding_references": [
     {
       "funder_name": "Two Cortivision Photon Cap devices were provided to Ryssa Moffat through the Cortivision Pathfinder Program. Oil pastels were provided to Ryssa Moffat by Caran D’Ache. Ryssa Moffat and Emily S. Cross were supported by the Social Brain Sciences Lab at ETH Zurich."
+    },
+    {
+      "funder_name": "Cortivision Pathfinder Program"
+    },
+    {
+      "funder_name": "Caran D'Ache"
+    },
+    {
+      "funder_name": "Social Brain Sciences Lab, ETH Zurich"
     }
   ],
-  "acknowledgements": "We would like to emphasise how thankful we are to the research and student assistants who helped collect and prepare the InterGen Synchrony Dataset. We thank Tessa Portier and Medea Häuselmann for their assistance with data collection. We thank Luca Naudszus for contributing to pose estimation. We thank Linda Fanconi for communicating with prospective participants and scheduling sessions. We thank Alistair Gadola for coding participant behaviour from videos. We thank Fanny Mougel for editing the digitised drawings. We thank Greta Bramow for creating the web-based experiment to collect external ratings and correcting text-based qualitative data. We thank Alistair Gadola and Filiz Kanele for correcting interview transcripts. We thank Ahmed Eldably for facilitating the transformation of the various data types into a BIDS compatible format. We thank Chris Markiewicz and the OpenNeuro Team for providing the platform and technical support needed to publish this dataset."
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tif",
+    ".tsv",
+    ".txt",
+    ".yml"
+  ],
+  "description": "A longitudinal fNIRS hyperscanning dataset capturing relationship development and collaboration in same generation and intergenerational dyads. 122 community-dwelling younger and older adults in Zurich completed six weekly sessions of drawing and collaborative tasks. The dataset includes BIDS-formatted fNIRS recordings, plus behavioural coding, motion capture, drawings, self-report questionnaires, qualitative interviews, and external ratings of the drawings.",
+  "methods_description": "Dyads of younger (18-35 years) and older (69+ years) adults were recorded with wearable fNIRS over six consecutive weekly sessions while drawing alone and co-drawing. Additional data include digitised optode coordinates, 2D motion capture, experimenter ratings, coded behaviour, pre- and post-session self-reports, exit interviews, and external ratings of drawings collected via Prolific.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "inter-brain synchrony"
+    },
+    {
+      "term": "intergenerational relationships"
+    },
+    {
+      "term": "collaborative drawing"
+    },
+    {
+      "term": "longitudinal study"
+    },
+    {
+      "term": "social connection"
+    }
+  ],
+  "source_hash": "482c28cd4a638ea0dc2480132ecf5bc6b81c4483023c6dc3351f8c6a895f8daf"
 }
