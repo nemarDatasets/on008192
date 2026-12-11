@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "InterGenSynchrony Dataset",
-  "description": "A longitudinal fNIRS hyperscanning dataset of 122 community-dwelling younger and older adults in Zurich, paired into intergenerational and same generation dyads over six consecutive weekly sessions of collaborative drawing. In addition to fNIRS recordings in BIDS format, the sourcedata include motion capture, drawings, coded behaviour, self-report questionnaires, exit interviews, optode coordinates, and external ratings of drawings by online raters. The dataset supports research on inter-brain synchrony and relationship development across generations.",
-  "methods_description": "Dyads completed six weekly sessions of drawing alone and co-drawing tasks while fNIRS was recorded with mobile Cortivision Photon Cap devices. Optode positions were digitised, 2D motion capture of drawing was recorded, and pre- and post-session self-reports, behaviour coding, exit interviews, and external ratings of drawings (via Prolific) were collected.",
+  "description": "A longitudinal fNIRS hyperscanning dataset capturing relationship development and collaboration in same generation and intergenerational dyads. 122 community-dwelling younger and older adults in Zurich took part in six weekly sessions of collaborative drawing. The dataset also includes motion capture, behavioural coding, self-report questionnaires, drawings, exit interviews, and external ratings of the drawings.",
+  "methods_description": "Dyads of younger and older adults completed six consecutive weekly sessions of individual and collaborative drawing while fNIRS was recorded from both partners (SNIRF format, BIDS-organised). Additional data include digitised optode coordinates, 2D motion capture, coded behaviour, pre- and post-session self-reports, exit interviews, and external ratings of drawings collected via Prolific from 103 UK raters.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -32,25 +32,33 @@
       "term": "hyperscanning"
     },
     {
-      "term": "Intergenerational Relations",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016901"
+      "term": "interpersonal neural synchrony"
     },
     {
-      "term": "inter-brain synchrony"
+      "term": "intergenerational relationships"
     },
     {
       "term": "collaborative drawing"
     },
     {
-      "term": "Longitudinal Studies",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008137"
+      "term": "longitudinal"
+    },
+    {
+      "term": "older adults"
+    },
+    {
+      "term": "aging"
     },
     {
       "term": "motion capture"
+    },
+    {
+      "term": "social connection"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -105,13 +113,10 @@
       "funder_name": "Two Cortivision Photon Cap devices were provided to Ryssa Moffat through the Cortivision Pathfinder Program. Oil pastels were provided to Ryssa Moffat by Caran D’Ache. Ryssa Moffat and Emily S. Cross were supported by the Social Brain Sciences Lab at ETH Zurich."
     },
     {
-      "funder_name": "Cortivision Pathfinder Program"
-    },
-    {
-      "funder_name": "Caran D'Ache"
-    },
-    {
       "funder_name": "Social Brain Sciences Lab, ETH Zurich"
+    },
+    {
+      "funder_name": "Cortivision Pathfinder Program"
     },
     {
       "funder_name": "Caran d'Ache"
@@ -136,5 +141,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "482c28cd4a638ea0dc2480132ecf5bc6b81c4483023c6dc3351f8c6a895f8daf"
+  "source_hash": "6b8890db771b9065aeab7787898f2ba60b5c11a1fad23c0cbbf0d1edb120ae1a"
 }
