@@ -1,7 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "InterGenSynchrony Dataset",
+  "description": "A longitudinal fNIRS hyperscanning dataset of 122 community-dwelling younger and older adults in Zurich, paired into intergenerational and same generation dyads over six consecutive weekly sessions of collaborative drawing. In addition to fNIRS recordings in BIDS format, the sourcedata include motion capture, drawings, coded behaviour, self-report questionnaires, exit interviews, optode coordinates, and external ratings of drawings by online raters. The dataset supports research on inter-brain synchrony and relationship development across generations.",
+  "methods_description": "Dyads completed six weekly sessions of drawing alone and co-drawing tasks while fNIRS was recorded with mobile Cortivision Photon Cap devices. Optode positions were digitised, 2D motion capture of drawing was recorded, and pre- and post-session self-reports, behaviour coding, exit interviews, and external ratings of drawings (via Prolific) were collected.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -22,6 +24,35 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "Intergenerational Relations",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016901"
+    },
+    {
+      "term": "inter-brain synchrony"
+    },
+    {
+      "term": "collaborative drawing"
+    },
+    {
+      "term": "Longitudinal Studies",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008137"
+    },
+    {
+      "term": "motion capture"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008192.v1.0.5",
@@ -81,15 +112,18 @@
     },
     {
       "funder_name": "Social Brain Sciences Lab, ETH Zurich"
+    },
+    {
+      "funder_name": "Caran d'Ache"
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "74.82 GB (5105 files)"
   ],
   "formats": [
     ".csv",
@@ -101,31 +135,6 @@
     ".tsv",
     ".txt",
     ".yml"
-  ],
-  "description": "A longitudinal fNIRS hyperscanning dataset capturing relationship development and collaboration in same generation and intergenerational dyads. 122 community-dwelling younger and older adults in Zurich completed six weekly sessions of drawing and collaborative tasks. The dataset includes BIDS-formatted fNIRS recordings, plus behavioural coding, motion capture, drawings, self-report questionnaires, qualitative interviews, and external ratings of the drawings.",
-  "methods_description": "Dyads of younger (18-35 years) and older (69+ years) adults were recorded with wearable fNIRS over six consecutive weekly sessions while drawing alone and co-drawing. Additional data include digitised optode coordinates, 2D motion capture, experimenter ratings, coded behaviour, pre- and post-session self-reports, exit interviews, and external ratings of drawings collected via Prolific.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "hyperscanning"
-    },
-    {
-      "term": "inter-brain synchrony"
-    },
-    {
-      "term": "intergenerational relationships"
-    },
-    {
-      "term": "collaborative drawing"
-    },
-    {
-      "term": "longitudinal study"
-    },
-    {
-      "term": "social connection"
-    }
   ],
   "source_hash": "482c28cd4a638ea0dc2480132ecf5bc6b81c4483023c6dc3351f8c6a895f8daf"
 }
