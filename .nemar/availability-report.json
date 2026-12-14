@@ -1,0 +1,18 @@
+{
+  "dataset_id": "on008192",
+  "version": "1.0.0",
+  "generated_at": "2026-12-14T03:00:44.011Z",
+  "source": {
+    "type": "openneuro",
+    "id": "ds008192"
+  },
+  "complete": true,
+  "completeness": {
+    "files_present": 5104,
+    "files_declared": 5104,
+    "bytes_present": 80333354402,
+    "bytes_declared": 80343872836,
+    "pct_bytes": 0.9998690823129541
+  },
+  "missing": []
+}
